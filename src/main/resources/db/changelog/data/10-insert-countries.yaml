@@ -1,0 +1,17 @@
+databaseChangeLog:
+  - changeSet:
+      id: insert-multiple-data
+      author: sofiiakhapal
+      changes:
+        - insert:
+            tableName: countries
+            columns:
+              - column: { name: "name", value: "UK" }
+        - insert:
+            tableName: countries
+            columns:
+              - column: { name: "name", value: "USA" }
+        - insert:
+            tableName: countries
+            columns:
+              - column: { name: "name", value: "South Korea" }

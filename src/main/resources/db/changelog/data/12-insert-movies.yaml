@@ -1,0 +1,25 @@
+databaseChangeLog:
+  - changeSet:
+      id: insert-initial-data
+      author: sofiiakhapal
+      changes:
+        - insert:
+            tableName: movies
+            columns:
+              - column: { name: "title", value: "Young Sherlock" }
+        - insert:
+            tableName: movies
+            columns:
+              - column: { name: "title", value: "Iron Man" }
+        - insert:
+            tableName: movies
+            columns:
+              - column: { name: "title", value: "Stranger Things" }
+        - insert:
+            tableName: movies
+            columns:
+              - column: { name: "title", value: "Avengers" }
+        - insert:
+            tableName: movies
+            columns:
+              - column: { name: "title", value: "Supernatural" }

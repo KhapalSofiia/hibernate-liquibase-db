@@ -1,0 +1,30 @@
+databaseChangeLog:
+  - changeSet:
+      id: insert-initial-data
+      author: sofiiakhapal
+      changes:
+        - insert:
+            tableName: actors
+            columns:
+              - column: { name: "name", value: "Tom Holland" }
+              - column: { name: "country_id", value: 1 }
+        - insert:
+            tableName: actors
+            columns:
+              - column: { name: "name", value: "Tom Hardy" }
+              - column: { name: "country_id", value: 1 }
+        - insert:
+            tableName: actors
+            columns:
+              - column: { name: "name", value: "Zendaya" }
+              - column: { name: "country_id", value: 2 }
+        - insert:
+            tableName: actors
+            columns:
+              - column: { name: "name", value: "Hero Fiennes Tiffin" }
+              - column: { name: "country_id", value: 1 }
+        - insert:
+            tableName: actors
+            columns:
+              - column: { name: "name", value: "Ko Yoon-jeong" }
+              - column: { name: "country_id", value: 3 }

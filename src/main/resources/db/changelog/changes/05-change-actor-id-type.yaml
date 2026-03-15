@@ -1,0 +1,11 @@
+databaseChangeLog:
+  - changeSet:
+      id: change-actor-id-type
+      author: khapalsofiia
+      changes:
+        - modifyDataType:
+            tableName: actors
+            columnName: id
+            newDataType: integer
+
+

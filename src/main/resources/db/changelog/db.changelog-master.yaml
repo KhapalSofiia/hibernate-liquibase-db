@@ -1,0 +1,25 @@
+databaseChangeLog:
+  # Створення таблиць
+  - include:
+      file: db/changelog/init/01-create-countries-table.yaml
+  - include:
+      file: db/changelog/init/02-create-actors-table.yaml
+  - include:
+      file: db/changelog/init/03-create-movies-table.yaml
+  - include:
+      file: db/changelog/init/04-create-movies-actors-table.yaml
+
+  # Зміна таблиуі
+  - include:
+      file: db/changelog/changes/05-change-actor-id-type.yaml
+
+  # Заповнення таблиць
+  - include:
+      file: db/changelog/data/10-insert-countries.yaml
+  - include:
+      file: db/changelog/data/11-insert-actors.yaml
+  - include:
+      file: db/changelog/data/12-insert-movies.yaml
+  - include:
+      file: db/changelog/data/13-insert-movies-actors.yaml
+
